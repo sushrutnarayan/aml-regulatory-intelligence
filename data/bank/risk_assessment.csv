@@ -1,0 +1,11 @@
+risk_id,risk_category,risk_description,inherent_risk,residual_risk
+R001,Kundenrisiko,Erhöhte Geldwäscherisiken durch komplexe Kunden- und Eigentümerstrukturen,High,Medium
+R002,Länderrisiko,Transaktionen mit Ländern mit erhöhtem Geldwäsche- und Terrorismusfinanzierungsrisiko,High,Medium
+R003,Transaktionsrisiko,Ungewöhnliche Transaktionsmuster und Abweichungen vom erwarteten Kundenverhalten,High,High
+R004,Produktrisiko,Missbrauch von Wertpapiergeschäften und Anlageprodukten zur Geldwäsche,High,High
+R005,Vertriebskanalrisiko,Identitätsmissbrauch und Betrugsrisiken bei digitalen Vertriebskanälen,High,Medium
+R006,Bargeldrisiko,Ungewöhnliche Bargeldeinzahlungen und zusammenhängende Transaktionen,High,Medium
+R007,Datenqualitätsrisiko,Unvollständige oder fehlerhafte Daten im Transaktionsmonitoring,High,High
+R008,Governance-Risiko,Unzureichende Dokumentation und verspätete Aktualisierung interner Sicherungsmaßnahmen,High,High
+R009,Sanktionsrisiko,Risiken im Zusammenhang mit der Umgehung gezielter Finanzsanktionen,High,Medium
+R010,Systemrisiko,Unzureichende Kalibrierung und Validierung des Transaktionsmonitorings,High,High

@@ -1,0 +1,27 @@
+profile_id,category,attribute,value
+BP001,Institution,Bank name,MainBridge Bank AG
+BP002,Institution,Headquarters,Frankfurt am Main Germany
+BP003,Institution,Institution type,Commercial bank
+BP004,Size,Retail customers,120000
+BP005,Size,SME customers,8500
+BP006,Size,Total assets EUR,4200000000
+BP007,Size,Employees,650
+BP008,Customers,Customer segments,Retail and SME customers
+BP009,Products,Current accounts,Yes
+BP010,Products,Savings accounts,Yes
+BP011,Products,Domestic payments,Yes
+BP012,Products,International payments,Yes
+BP013,Products,Investment products,Yes
+BP014,Products,Securities custody,Yes
+BP015,Products,Cryptocurrency services,No
+BP016,Products,Cash services,Yes
+BP017,Geography,Primary market,Germany
+BP018,Geography,International exposure,EU and selected non-EU countries
+BP019,Distribution,Physical branches,Yes
+BP020,Distribution,Online banking,Yes
+BP021,Distribution,Mobile banking,Yes
+BP022,AML infrastructure,Transaction monitoring,Rule-based system
+BP023,AML infrastructure,KYC and CDD,Yes
+BP024,AML infrastructure,PEP and sanctions screening,Yes
+BP025,AML infrastructure,Alert investigation,Manual investigation
+BP026,AML infrastructure,AI-based transaction monitoring,No

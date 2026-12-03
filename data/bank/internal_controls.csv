@@ -1,0 +1,13 @@
+control_id,risk_id,control_name,control_description,frequency,owner,evidence_status
+C001,R008,Jährliche Risikoanalyse,Die geldwäscherechtliche Risikoanalyse wird einmal jährlich überprüft und durch die Geschäftsleitung genehmigt.,Annual,AML Compliance,Documented
+C002,R001,Kundenrisikoklassifizierung,Kunden werden anhand ihrer Branche und geografischen Herkunft sowie ihrer Eigentümerstruktur einer Risikoklasse zugeordnet.,Onboarding, KYC Team,Documented
+C003,R005,Kundenidentifizierung,Die Identität neuer Kunden und wirtschaftlich Berechtigter wird vor Aufnahme der Geschäftsbeziehung überprüft.,Onboarding,KYC Team,Documented
+C004,R001,KYC-Aktualisierung,Kundeninformationen werden in Abhängigkeit von der Risikoklasse in regelmäßigen Abständen aktualisiert.,Periodic,KYC Team,Partial
+C005,R002,Länderrisikoüberwachung,Zahlungstransaktionen mit Bezug zu Ländern mit erhöhtem Geldwäscherisiko werden automatisiert überwacht.,Daily,Transaction Monitoring,Documented
+C006,R003,Transaktionsvolumenüberwachung,Ungewöhnlich hohe Zahlungstransaktionen werden anhand festgelegter Schwellenwerte identifiziert und zur manuellen Prüfung weitergeleitet.,Daily,Transaction Monitoring,Documented
+C007,R006,Erkennung zusammenhängender Transaktionen,Mehrere auffällige Bargeldeinzahlungen desselben Kunden werden innerhalb eines definierten Zeitraums aggregiert und überwacht.,Daily,Transaction Monitoring,Documented
+C008,R009,PEP- und Sanktionsprüfung,Kunden und Zahlungstransaktionen werden gegen relevante PEP- und Sanktionslisten geprüft.,Daily,Financial Crime Compliance,Documented
+C009,R010,Kalibrierung des Monitoring-Regelwerks,Die Schwellenwerte bestehender Monitoring-Regeln werden einmal jährlich anhand historischer Alerts überprüft.,Annual,Transaction Monitoring,Partial
+C010,R007,Datenqualitätskontrollen,Die Vollständigkeit der täglichen Transaktionsdateien wird anhand der Anzahl übermittelter Datensätze kontrolliert.,Daily,IT Operations,Partial
+C011,R003,Alert-Bearbeitung und Eskalation,Generierte Alerts werden manuell untersucht und bei Verdacht an den Geldwäschebeauftragten eskaliert.,Ongoing,AML Investigation,Documented
+C012,R008,Regulatorisches Monitoring,Neue regulatorische Veröffentlichungen und Geldwäschetypologien werden im Rahmen der jährlichen Risikoanalyse bewertet.,Annual,AML Compliance,Missing
