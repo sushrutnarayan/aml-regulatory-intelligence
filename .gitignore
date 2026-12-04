@@ -19,3 +19,8 @@ reports/
 
 # macOS system files
 .DS_Store
+# Regulatory PDFs and generated data
+*.pdf
+/data/raw/
+/data/processed/
+/reports/
