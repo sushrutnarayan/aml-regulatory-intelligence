@@ -1,0 +1,9 @@
+requirement_id,expected_control_id,rationale
+AMLA-001,C012,Emerging risks and typologies
+AMLA-003,C007,Linked transactions
+AMLA-005,C009,Monitoring configuration
+AMLA-006,C009,Monitoring updates
+AMLA-008,C010,Data quality controls
+AMLA-012,C010,Data integrity
+BAFIN-008,C001,Risk assessment review
+BAFIN-011,C004,Customer information updates

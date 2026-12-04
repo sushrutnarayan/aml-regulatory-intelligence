@@ -1,0 +1,6 @@
+requirement_id,source_id,pdf_page_start,pdf_page_end,section_reference,risk_id,original_text,expectation
+AMLA-F001,AMLA2026F,34,35,49,R008,"to which they might be exposed","Identify and assess relevant emerging ML/TF methods and typologies without undue delay and ensure that the monitoring system can integrate relevant new developments."
+AMLA-F002,AMLA2026F,41,41,79,R007,"regular data cleansing","Implement robust data quality controls, data validation processes and regular data cleansing."
+AMLA-F003,AMLA2026F,42,42,82,R010,"sole validation method","Apply documented transition and validation procedures for material monitoring changes including risk-based testing beyond comparison with previous system outputs."
+AMLA-F004,AMLA2026F,43,43,90,R008,"human oversight","Ensure analytical tools support rather than replace monitoring decisions with appropriate governance, human oversight, review and controls to prevent and mitigate bias and discrimination."
+AMLA-F005,AMLA2026F,22,22,12,R008,"unjustified discriminatory effects","Ensure monitoring frameworks respect fundamental rights and data protection requirements, use risk-relevant criteria and avoid unjustified discriminatory effects."

@@ -1,0 +1,6 @@
+final_requirement_id,draft_requirement_id,change_type,change_description
+AMLA-F001,AMLA-001,Amended,"More explicit consideration of institution-specific exposure and integration of emerging developments into the monitoring system."
+AMLA-F002,AMLA-008,Unchanged,"The selected data quality and cleansing expectation remains substantively unchanged."
+AMLA-F003,AMLA-009,Amended,"More explicit risk-based validation methods for material changes beyond comparison with legacy outputs."
+AMLA-F004,AMLA-013,Amended,"Strengthened wording on human oversight and the role of analytical tools with explicit bias prevention and mitigation."
+AMLA-F005,,New,"New explicit general provision concerning fundamental rights, data protection and non-discrimination."
